@@ -1,0 +1,10 @@
+{
+  "title": "Schedule Generation Using Knowledge Base for Contention-Free Medium Access in IoT Networks",
+  "authors": ["Jay Patel", "K. Shashi Prabh"],
+  "publication": "IEEE 10th World Forum on Internet of Things (WF-IoT)",
+  "date": "Nov 2024",
+  "doi": "10.1109/WF-IoT62078.2024.10811409",
+  "abstract": "Presents a knowledge-base–driven scheduler that coordinates contention-free medium access for large IoT deployments, reducing collisions and improving throughput.",
+  "link": "https://doi.org/10.1109/WF-IoT62078.2024.10811409",
+  "keywords": ["IoT", "Knowledge Base", "Medium Access Control", "Scheduling"]
+}

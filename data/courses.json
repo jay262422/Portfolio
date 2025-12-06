@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Data Structures and Algorithms",
+    "category": "Core",
+    "description": "Fundamental data structures and algorithm design techniques"
+  },
+  {
+    "id": 2,
+    "name": "Database Management Systems",
+    "category": "Core",
+    "description": "Database design, SQL, and database administration"
+  },
+  {
+    "id": 3,
+    "name": "Operating Systems",
+    "category": "Core",
+    "description": "Process management, memory management, and file systems"
+  },
+  {
+    "id": 4,
+    "name": "Computer Networks",
+    "category": "Core",
+    "description": "Network protocols, architecture, and security"
+  },
+  {
+    "id": 5,
+    "name": "Software Engineering",
+    "category": "Core",
+    "description": "Software development lifecycle and methodologies"
+  },
+  {
+    "id": 6,
+    "name": "Web Development",
+    "category": "Elective",
+    "description": "Frontend and backend web development technologies"
+  },
+  {
+    "id": 7,
+    "name": "Machine Learning",
+    "category": "Elective",
+    "description": "Introduction to ML algorithms and applications"
+  },
+  {
+    "id": 8,
+    "name": "Cloud Computing",
+    "category": "Elective",
+    "description": "Cloud services, deployment, and architecture"
+  }
+]
+

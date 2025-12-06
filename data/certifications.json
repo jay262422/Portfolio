@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "AMRx: Autonomous Mobile Robots",
+    "issuer": "ETHx (ETH Zurich) via edX",
+    "date": "November 2025",
+    "credentialId": "88bd8b25fc0e46a097cfd68f7f05d227",
+    "link": "https://courses.edx.org/certificates/88bd8b25fc0e46a097cfd68f7f05d227",
+    "badge": "/images/edx-ethx-badge.png",
+    "description": "Verified certificate from ETH Zurich's course on Autonomous Mobile Robots. Completed comprehensive study on robotics, autonomous systems, and mobile robot navigation offered by ETHx, an online learning initiative of ETH Zurich."
+  },
+  {
+    "id": 2,
+    "title": "AWS Educate Machine Learning - DeepRacer",
+    "issuer": "AWS Educate",
+    "date": "2023",
+    "credentialId": "",
+    "link": "",
+    "badge": "/images/aws-deepracer-badge.png",
+    "description": "Participated in a month-long event focused on autonomous racing simulation using deep learning techniques. Learned reward-based training methodologies for reinforcement learning and explored practical applications of ML, DL, and AI through AWS tools."
+  }
+]

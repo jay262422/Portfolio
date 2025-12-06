@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "title": "Wumpus World Solver (AI based)",
+    "description": "Built a knowledge-based agent using DPLL to solve the Wumpus World problem. Programmed a Raspberry Pi car to navigate a physical grid using color detection for hazard identification. Developed a Python Pygame simulation for real-time visualization of the agent's decisions. Enhanced skills in AI logic, hardware integration, and Python development.",
+    "technologies": ["Python", "DPLL Algorithm", "Raspberry Pi", "Pygame", "Color Detection", "Knowledge Base"],
+    "githubLink": "https://github.com/jay262422/AI_Wumpus_World_solve_KnowledgeBase",
+    "liveLink": null,
+    "image": "/images/wumpus-world.jpg",
+    "category": "Artificial Intelligence",
+    "date": "October 2023 - December 2023"
+  },
+  {
+    "id": 5,
+    "title": "Cloud Storage Platform with Payment Integration",
+    "description": "Developed custom JavaScript, HTTP, and CSS to modify the frontend and backend, enhancing user experience and functionality. Integrated MySQL database with custom APIs for user data management, including creating triggers and events for automation. Implemented Razorpay API for subscription management and seamless payment processing.",
+    "technologies": ["JavaScript", "HTML5", "CSS3", "MySQL", "Razorpay API", "XAMPP", "Backend Development"],
+    "githubLink": null,
+    "liveLink": null,
+    "image": "/images/cloud-storage.jpg",
+    "category": "Web Development"
+  },
+  {
+    "id": 2,
+    "title": "UTRV Mobile Robot",
+    "description": "Unmanned Tracked Reconnaissance Vehicle built during Ahmedabad University’s ENR508 course. Includes drive control, sensor integration, and remote operation interface.",
+    "technologies": ["JavaScript", "Robotics", "Embedded Systems"],
+    "githubLink": "https://github.com/jay262422/UTRV-Mobile-Robot",
+    "liveLink": null,
+    "image": "/images/utrv-robot.jpg",
+    "category": "Robotics"
+  },
+  {
+    "id": 3,
+    "title": "Rain Prediction Bayesian Network",
+    "description": "Bayesian network forecasting tomorrow’s rainfall by modeling today’s weather observations. Provides a pygame interface to compare probabilistic predictions.",
+    "technologies": ["Python", "Bayesian Networks", "Pygame"],
+    "githubLink": "https://github.com/jay262422/sem5_Rain-prediction_Bayesian_Network",
+    "liveLink": null,
+    "image": "/images/rain-prediction.jpg",
+    "category": "Data Science"
+  },
+  {
+    "id": 4,
+    "title": "Computer Vision Coursework",
+    "description": "Team project for CSE-541 demonstrating image processing and machine-learning pipelines for recognition tasks, including dataset preparation and evaluation.",
+    "technologies": ["Python", "OpenCV", "Machine Learning"],
+    "githubLink": "https://github.com/jay262422/CSE-541-Computer-Vision-2023-Group7",
+    "liveLink": null,
+    "image": "/images/computer-vision.jpg",
+    "category": "Computer Vision"
+  }
+]

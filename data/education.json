@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "institution": "School of Engineering and Applied Science, Ahmedabad University",
+    "degree": "Bachelor's degree in Computer Science",
+    "field": "Computer Science",
+    "startDate": "September 2020",
+    "endDate": "April 2024",
+    "description": "Completed Bachelor's degree in Computer Science with focus on AI, IoT, Computer Vision, and software development. Gained expertise in object-oriented programming, web development, networking, and machine learning."
+  },
+  {
+    "id": 2,
+    "institution": "Your School Name",
+    "degree": "High School",
+    "field": "Science",
+    "startDate": "2018",
+    "endDate": "2020",
+    "description": "Completed high school education with focus on science and mathematics."
+  }
+]
+

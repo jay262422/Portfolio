@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "company": "Tech Company Inc.",
+    "position": "Software Developer Intern",
+    "startDate": "June 2023",
+    "endDate": "August 2023",
+    "location": "Remote",
+    "description": "Worked on developing and maintaining web applications using modern technologies.",
+    "achievements": [
+      "Developed new features for the company's main product",
+      "Fixed critical bugs and improved application performance",
+      "Collaborated with team members using Agile methodologies"
+    ]
+  },
+  {
+    "id": 2,
+    "company": "Startup XYZ",
+    "position": "Frontend Developer",
+    "startDate": "January 2024",
+    "endDate": "Present",
+    "location": "Hybrid",
+    "description": "Building responsive and interactive user interfaces for web applications.",
+    "achievements": [
+      "Improved page load time by 40%",
+      "Implemented responsive design for mobile devices",
+      "Led code reviews and mentored junior developers"
+    ]
+  },
+  {
+    "id": 3,
+    "company": "Ahmedabad University",
+    "position": "Teaching Assistant - Social Network Analysis & Computer Networks",
+    "startDate": "January 2024",
+    "endDate": "May 2024",
+    "location": "Ahmedabad, India",
+    "description": "Assisted in conducting lab sessions and managing student projects, providing guidance on complex topics, and helping students stay on track with their assignments.",
+    "achievements": [
+      "Guided students through graph theory and network analysis projects, helping with Python implementations of algorithms such as community detection and graph visualization",
+      "Assisted students in understanding network protocols and TCP/IP configurations",
+      "Developed Linux shell scripts to automate the code grading process",
+      "Managed virtualized network environments for network testing",
+      "Developed skills in teamwork, communication, and academic support"
+    ]
+  },
+  {
+    "id": 4,
+    "company": "Prabhat Foundation",
+    "position": "Volunteer",
+    "startDate": "December 2021",
+    "endDate": "January 2022",
+    "location": "Ahmedabad, India",
+    "description": "Volunteered with an NGO focused on creating awareness about sports games for people with disabilities.",
+    "achievements": [
+      "Created videos and posters related to sports games in which people with disabilities can participate",
+      "Helped participants understand game rules and how to participate",
+      "Contributed to community outreach and awareness initiatives"
+    ]
+  }
+]
+
